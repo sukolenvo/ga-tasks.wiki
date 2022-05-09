@@ -1,2 +1,11 @@
 Welcome to the ga-tasks wiki!
-Test
+
+== Test
+
+[graphviz,target=diagram,format=svg]
+----
+digraph g {
+  moduleY [label="Test"];
+  test [label="Test", color=blue];
+}
+----
